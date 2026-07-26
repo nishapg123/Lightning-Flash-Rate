@@ -27,6 +27,10 @@ Typical variables include:
 * Latitude
 * Longitude
 * Time
+* 
+Data Availability
+
+The code in this repository is released under the MIT License. The datasets used in this project are obtained from their respective data providers and remain subject to the providers' terms and conditions. Users should download the data directly from the official sources where applicable.
 
 ---
 
