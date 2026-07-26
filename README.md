@@ -91,6 +91,10 @@ The workflows in this repository can be adapted for studies involving:
 * Environmental data visualization
 
 ---
+## Citation
+
+If you use this code in your research, please cite:
+Nisha, P. G. et al. “Role of north Indian Ocean on the lightning flash rate of the Indian land region.” Theoretical and Applied Climatology 153 (2023): 73 - 86.
 
 ## Author
 
